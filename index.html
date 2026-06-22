@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic meta setup -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Fitness and Wellness Information website with workout guidance, nutrition tips, BMI calculator, testimonials, and wellness resources." />
+  <title>Fitness & Wellness Information</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="[fonts.googleapis.com](https://fonts.googleapis.com)" />
+  <link rel="preconnect" href="[fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin />
+  <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap)" rel="stylesheet" />
+
+  <!-- Font Awesome for social/media icons -->
+  <link
+    rel="stylesheet"
+    href="[cdnjs.cloudflare.com](https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css)"
+    integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkR4j8RykGGBR65C3R5iR+8abB8+E0ITbMkw=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <!-- External stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="header" id="top">
+    <nav class="navbar container">
+      <a href="#home" class="logo" aria-label="Fitness and Wellness home">
+        <span class="logo-icon"><i class="fa-solid fa-dumbbell"></i></span>
+        <span>FitWell</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#benefits" class="nav-link">Benefits</a></li>
+        <li><a href="#nutrition" class="nav-link">Nutrition</a></li>
+        <li><a href="#workouts" class="nav-link">Workouts</a></li>
+        <li><a href="#bmi" class="nav-link">BMI</a></li>
+        <li><a href="#tips" class="nav-link">Tips</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section" id="home">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <div class="hero-text reveal">
+          <p class="hero-tag">Fitness and Wellness Information</p>
+          <h1>Build a Healthier, Stronger, and More Balanced Life</h1>
+          <p>
+            Explore practical fitness guidance, nutrition insights, wellness tips,
+            and tools that help you stay active, energized, and focused every day.
+          </p>
+          <div class="hero-buttons">
+            <a href="#workouts" class="btn btn-primary">Explore Workouts</a>
+            <a href="#bmi" class="btn btn-secondary">Check Your BMI</a>
+          </div>
+        </div>
+
+        <div class="hero-card reveal">
+          <div class="stat-card">
+            <h3>Daily Wellness Focus</h3>
+            <div class="stat-list">
+              <div class="stat-item">
+                <span class="stat-number">30+</span>
+                <span class="stat-label">Minutes of movement</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">8</span>
+                <span class="stat-label">Glasses of water</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">7-8</span>
+                <span class="stat-label">Hours of sleep</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+      <div class="container grid-2">
+        <div class="section-image reveal">
+          <img
+            src="[images.unsplash.com](https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1000&q=80)"
+            alt="People exercising in a fitness environment"
+          />
+        </div>
+
+        <div class="section-content reveal">
+          <p class="section-tag">About Fitness & Wellness</p>
+          <h2>Your wellbeing is shaped by movement, nutrition, recovery, and mindset</h2>
+          <p>
+            Fitness and wellness go beyond appearance. They involve caring for your
+            body, supporting mental clarity, and creating sustainable habits that improve
+            quality of life over time.
+          </p>
+          <p>
+            A balanced routine can include regular exercise, wholesome meals, stress
+            management, hydration, and enough rest. Even small daily choices can produce
+            long-term benefits for overall health.
+          </p>
+          <div class="feature-points">
+            <div class="feature-point">
+              <i class="fa-solid fa-heart-pulse"></i>
+              <span>Support physical and mental health</span>
+            </div>
+            <div class="feature-point">
+              <i class="fa-solid fa-leaf"></i>
+              <span>Build habits that are practical and sustainable</span>
+            </div>
+            <div class="feature-point">
+              <i class="fa-solid fa-person-running"></i>
+              <span>Improve energy, mobility, and daily performance</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits section" id="benefits">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-tag">Benefits of Regular Exercise</p>
+          <h2>Consistent movement creates lasting health advantages</h2>
+        </div>
+
+        <div class="card-grid benefits-grid">
+          <article class="info-card reveal">
+            <div class="card-icon"><i class="fa-solid fa-heart-circle-check"></i></div>
+            <h3>Better Heart Health</h3>
+            <p>
+              Regular activity can help improve circulation, endurance, and cardiovascular function.
+            </p>
+          </article>
+
+          <article class="info-card reveal">
+            <div class="card-icon"><i class="fa-solid fa-brain"></i></div>
+            <h3>Improved Mood</h3>
+            <p>
+              Exercise may reduce stress and support emotional wellbeing through movement and routine.
+            </p>
+          </article>
+
+          <article class="info-card reveal">
+            <div class="card-icon"><i class="fa-solid fa-bed"></i></div>
+            <h3>Better Sleep</h3>
+            <p>
+              Physical activity can help regulate sleep patterns and improve sleep quality.
+            </p>
+          </article>
+
+          <article class="info-card reveal">
+            <div class="card-icon"><i class="fa-solid fa-bolt"></i></div>
+            <h3>More Energy</h3>
+            <p>
+              Staying active often improves stamina and helps you feel more energized throughout the day.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nutrition Section -->
+    <section class="nutrition section" id="nutrition">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-tag">Healthy Nutrition</p>
+          <h2>Food is a major part of strength, recovery, and wellness</h2>
+        </div>
+
+        <div class="nutrition-layout">
+          <div class="nutrition-text reveal">
+            <p>
+              Nutritious eating supports exercise performance, muscle recovery, immune
+              health, and steady energy levels. A healthy approach focuses on balance
+              rather than extremes.
+            </p>
+            <ul class="nutrition-list">
+              <li>Choose whole foods such as fruits, vegetables, whole grains, and legumes.</li>
+              <li>Include lean protein sources to support muscle repair and growth.</li>
+              <li>Stay hydrated throughout the day, especially before and after exercise.</li>
+              <li>Limit highly processed foods and added sugars where possible.</li>
+            </ul>
+          </div>
+
+          <div class="nutrition-cards">
+            <article class="mini-card reveal">
+              <i class="fa-solid fa-apple-whole"></i>
+              <h3>Balanced Meals</h3>
+              <p>Include protein, fiber, healthy fats, and complex carbohydrates.</p>
+            </article>
+
+            <article class="mini-card reveal">
+              <i class="fa-solid fa-glass-water"></i>
+              <h3>Hydration</h3>
+              <p>Drink enough water to support performance and recovery.</p>
+            </article>
+
+            <article class="mini-card reveal">
+              <i class="fa-solid fa-seedling"></i>
+              <h3>Whole Foods</h3>
+              <p>Focus on nutrient-dense ingredients for long-term wellness.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Workout Categories -->
+    <section class="workouts section" id="workouts">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-tag">Workout Categories</p>
+          <h2>Choose the training style that matches your goals</h2>
+        </div>
+
+        <div class="card-grid workout-grid">
+          <article class="workout-card reveal">
+            <div class="workout-icon"><i class="fa-solid fa-person-running"></i></div>
+            <h3>Cardio</h3>
+            <p>
+              Cardio workouts such as walking, cycling, and jogging help improve endurance and heart health.
+            </p>
+          </article>
+
+          <article class="workout-card reveal">
+            <div class="workout-icon"><i class="fa-solid fa-dumbbell"></i></div>
+            <h3>Strength Training</h3>
+            <p>
+              Resistance training helps build muscle, increase strength, and support bone health.
+            </p>
+          </article>
+
+          <article class="workout-card reveal">
+            <div class="workout-icon"><i class="fa-solid fa-spa"></i></div>
+            <h3>Yoga</h3>
+            <p>
+              Yoga combines movement, breath, and focus to support flexibility, balance, and relaxation.
+            </p>
+          </article>
+
+          <article class="workout-card reveal">
+            <div class="workout-icon"><i class="fa-solid fa-child-reaching"></i></div>
+            <h3>Flexibility</h3>
+            <p>
+              Stretching and mobility work help maintain range of motion and reduce stiffness.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BMI Calculator -->
+    <section class="bmi section" id="bmi">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-tag">BMI Calculator</p>
+          <h2>Estimate your Body Mass Index</h2>
+        </div>
+
+        <div class="bmi-wrapper">
+          <div class="bmi-info reveal">
+            <h3>How BMI works</h3>
+            <p>
+              BMI is a simple calculation based on your height and weight. It can provide
+              a general health indicator, though it does not measure body composition directly.
+            </p>
+            <div class="bmi-scale">
+              <div><strong>Underweight:</strong> Below 18.5</div>
+              <div><strong>Normal:</strong> 18.5 - 24.9</div>
+              <div><strong>Overweight:</strong> 25 - 29.9</div>
+              <div><strong>Obese:</strong> 30 or higher</div>
+            </div>
+          </div>
+
+          <div class="bmi-card reveal">
+            <form id="bmi-form" novalidate>
+              <div class="form-group">
+                <label for="height">Height (cm)</label>
+                <input type="number" id="height" name="height" placeholder="Enter height in cm" min="1" required />
+              </div>
+
+              <div class="form-group">
+                <label for="weight">Weight (kg)</label>
+                <input type="number" id="weight" name="weight" placeholder="Enter weight in kg" min="1" required />
+              </div>
+
+              <button type="submit" class="btn btn-primary full-width">Calculate BMI</button>
+            </form>
+
+            <div class="bmi-result" id="bmi-result" aria-live="polite">
+              Enter your details to see your BMI result.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wellness Tips -->
+    <section class="tips section" id="tips">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-tag">Daily Wellness Tips</p>
+          <h2>Small habits can make a big difference</h2>
+        </div>
+
+        <div class="card-grid tips-grid">
+          <article class="tip-card reveal">
+            <i class="fa-solid fa-glass-water"></i>
+            <h3>Stay Hydrated</h3>
+            <p>Drink water consistently during the day to support focus and body function.</p>
+          </article>
+
+          <article class="tip-card reveal">
+            <i class="fa-solid fa-person-walking"></i>
+            <h3>Move Often</h3>
+            <p>Take short walking or stretching breaks if you sit for long periods.</p>
+          </article>
+
+          <article class="tip-card reveal">
+            <i class="fa-solid fa-moon"></i>
+            <h3>Prioritize Sleep</h3>
+            <p>Quality rest supports recovery, energy levels, and mental performance.</p>
+          </article>
+
+          <article class="tip-card reveal">
+            <i class="fa-solid fa-face-smile"></i>
+            <h3>Manage Stress</h3>
+            <p>Use breathing, mindfulness, or calming routines to improve resilience.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials section" id="testimonials">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-tag">Testimonials</p>
+          <h2>What people appreciate about healthy living</h2>
+        </div>
+
+        <div class="card-grid testimonial-grid">
+          <article class="testimonial-card reveal">
+            <p class="quote">
+              "Following a simple exercise routine and eating better helped me feel more energized and focused."
+            </p>
+            <div class="testimonial-user">
+              <div class="avatar">A</div>
+              <div>
+                <h3>Aisha</h3>
+                <span>Office Professional</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <p class="quote">
+              "Strength training and daily walks improved my confidence, posture, and overall wellbeing."
+            </p>
+            <div class="testimonial-user">
+              <div class="avatar">R</div>
+              <div>
+                <h3>Rahul</h3>
+                <span>Fitness Enthusiast</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <p class="quote">
+              "Yoga and mindful nutrition brought more balance to my routine and reduced everyday stress."
+            </p>
+            <div class="testimonial-user">
+              <div class="avatar">N</div>
+              <div>
+                <h3>Nina</h3>
+                <span>Wellness Learner</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter section">
+      <div class="container newsletter-box reveal">
+        <div class="newsletter-text">
+          <p class="section-tag">Newsletter Subscription</p>
+          <h2>Get fitness and wellness updates in your inbox</h2>
+          <p>
+            Subscribe for practical tips, workout ideas, and wellness inspiration.
+          </p>
+        </div>
+
+        <form class="newsletter-form" id="newsletter-form" novalidate>
+          <div class="newsletter-input-group">
+            <label for="newsletter-email" class="sr-only">Email address</label>
+            <input
+              type="email"
+              id="newsletter-email"
+              name="email"
+              placeholder="Enter your email address"
+              required
+            />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </div>
+          <p class="form-message" id="form-message" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-tag">Contact</p>
+          <h2>Connect for fitness and wellness information</h2>
+        </div>
+
+        <div class="contact-grid">
+          <article class="contact-card reveal">
+            <i class="fa-solid fa-location-dot"></i>
+            <h3>Location</h3>
+            <p>123 Wellness Avenue, Healthy City</p>
+          </article>
+
+          <article class="contact-card reveal">
+            <i class="fa-solid fa-envelope"></i>
+            <h3>Email</h3>
+            <p>info@fitwell.com</p>
+          </article>
+
+          <article class="contact-card reveal">
+            <i class="fa-solid fa-phone"></i>
+            <h3>Phone</h3>
+            <p>+1 234 567 890</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <a href="#home" class="logo footer-logo">
+          <span class="logo-icon"><i class="fa-solid fa-dumbbell"></i></span>
+          <span>FitWell</span>
+        </a>
+        <p class="footer-text">
+          Fitness and wellness information designed to inspire healthier everyday habits.
+        </p>
+      </div>
+
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
